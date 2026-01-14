@@ -1,0 +1,15 @@
+{
+	"compilerOptions": {
+		// "rootDir": "./src",
+		"outDir": "./dist",
+		"module": "ESNext",
+		"target": "ES2023",
+		"moduleResolution": "node",
+		"strict": true,
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"skipLibCheck": true,
+		"sourceMap": true,
+		"declaration": false
+	}
+}
